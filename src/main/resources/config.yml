@@ -1,0 +1,531 @@
+settings:
+  # Interval quest otomatis dalam detik (300 = 5 menit, 180 = 3 menit)
+  interval-seconds: 300
+  # Minimal player online agar quest otomatis muncul
+  min-players: 1
+  # Auto-start saat server nyala
+  auto-start: true
+  # Batas waktu quest aktif (detik), 0 = tanpa batas
+  timeout-seconds: 120
+  # True jika pesan jawaban pemenang disembunyikan dari chat umum
+  cancel-winning-chat: false
+
+messages:
+  prefix: "&b&lᴊᴀᴠʀᴏᴄᴋ ǫᴜᴇsᴛ &8» &f"
+  quest-start: "&aQuest baru! Jawab di chat: &e{question} &7(Hadiah: Gacha GUI)"
+  quest-timeout: "&cWaktu quest habis! Jawaban yang benar adalah &e{answer}&c."
+  winner-broadcast: "&a&l{player} &ftelah berhasil menebak quest &7(&e{answer}&7) &fdan sedang membuka &d&lGacha GUI&f!"
+  gacha-won: "&aSelamat! Kamu mendapatkan {reward_name}&a!"
+  no-permission: "&cKamu tidak punya izin."
+
+gui:
+  title: "&8&lᴍᴇɴɢɢᴀᴄᴀ ʀᴇᴡᴀʀᴅ ǫᴜᴇsᴛ..."
+  spin-ticks: 28
+  spin-period-ticks: 3
+  close-delay-ticks: 30
+
+# Bank soal (160 quest: matematika, Minecraft trivia, dan pengetahuan umum)
+quests:
+  - question: "Berapa hasil dari 15 + 27?"
+    answers: ["42"]
+  - question: "Berapa hasil dari 12 x 8?"
+    answers: ["96"]
+  - question: "Berapa hasil dari 144 / 12?"
+    answers: ["12"]
+  - question: "Berapa hasil dari 45 + 38?"
+    answers: ["83"]
+  - question: "Berapa hasil dari 100 - 37?"
+    answers: ["63"]
+  - question: "Berapa hasil dari 9 x 9?"
+    answers: ["81"]
+  - question: "Berapa hasil dari 7 x 8?"
+    answers: ["56"]
+  - question: "Berapa hasil dari 64 / 8?"
+    answers: ["8"]
+  - question: "Berapa hasil dari 25 x 4?"
+    answers: ["100"]
+  - question: "Berapa hasil dari 150 - 75?"
+    answers: ["75"]
+  - question: "Berapa hasil dari 18 + 24?"
+    answers: ["42"]
+  - question: "Berapa hasil dari 11 x 11?"
+    answers: ["121"]
+  - question: "Berapa hasil dari 13 x 5?"
+    answers: ["65"]
+  - question: "Berapa hasil dari 81 / 9?"
+    answers: ["9"]
+  - question: "Berapa hasil dari 200 / 4?"
+    answers: ["50"]
+  - question: "Berapa hasil dari 33 + 67?"
+    answers: ["100"]
+  - question: "Berapa hasil dari 14 x 6?"
+    answers: ["84"]
+  - question: "Berapa hasil dari 90 - 46?"
+    answers: ["44"]
+  - question: "Berapa hasil dari 16 x 5?"
+    answers: ["80"]
+  - question: "Berapa hasil dari 120 / 6?"
+    answers: ["20"]
+  - question: "Berapa hasil dari 19 + 36?"
+    answers: ["55"]
+  - question: "Berapa hasil dari 17 x 3?"
+    answers: ["51"]
+  - question: "Berapa hasil dari 72 / 8?"
+    answers: ["9"]
+  - question: "Berapa hasil dari 85 - 29?"
+    answers: ["56"]
+  - question: "Berapa hasil dari 24 x 3?"
+    answers: ["72"]
+  - question: "Berapa hasil dari 49 + 51?"
+    answers: ["100"]
+  - question: "Berapa hasil dari 15 x 6?"
+    answers: ["90"]
+  - question: "Berapa hasil dari 108 / 9?"
+    answers: ["12"]
+  - question: "Berapa hasil dari 66 + 44?"
+    answers: ["110"]
+  - question: "Berapa hasil dari 18 x 4?"
+    answers: ["72"]
+  - question: "Berapa hasil dari 95 - 38?"
+    answers: ["57"]
+  - question: "Berapa hasil dari 21 x 4?"
+    answers: ["84"]
+  - question: "Berapa hasil dari 132 / 11?"
+    answers: ["12"]
+  - question: "Berapa hasil dari 58 + 27?"
+    answers: ["85"]
+  - question: "Berapa hasil dari 16 x 4?"
+    answers: ["64"]
+  - question: "Berapa hasil dari 75 / 5?"
+    answers: ["15"]
+  - question: "Berapa hasil dari 110 - 45?"
+    answers: ["65"]
+  - question: "Berapa hasil dari 23 + 49?"
+    answers: ["72"]
+  - question: "Berapa hasil dari 19 x 5?"
+    answers: ["95"]
+  - question: "Berapa hasil dari 96 / 8?"
+    answers: ["12"]
+  - question: "Berapa hasil dari 37 + 48?"
+    answers: ["85"]
+  - question: "Berapa hasil dari 14 x 7?"
+    answers: ["98"]
+  - question: "Berapa hasil dari 125 / 5?"
+    answers: ["25"]
+  - question: "Berapa hasil dari 88 - 39?"
+    answers: ["49"]
+  - question: "Berapa hasil dari 22 x 5?"
+    answers: ["110"]
+  - question: "Berapa hasil dari 63 + 29?"
+    answers: ["92"]
+  - question: "Berapa hasil dari 17 x 4?"
+    answers: ["68"]
+  - question: "Berapa hasil dari 84 / 7?"
+    answers: ["12"]
+  - question: "Berapa hasil dari 140 - 65?"
+    answers: ["75"]
+  - question: "Berapa hasil dari 26 + 38?"
+    answers: ["64"]
+  - question: "Berapa hasil dari 15 x 8?"
+    answers: ["120"]
+  - question: "Berapa hasil dari 91 / 7?"
+    answers: ["13"]
+  - question: "Berapa hasil dari 77 + 23?"
+    answers: ["100"]
+  - question: "Berapa hasil dari 18 x 5?"
+    answers: ["90"]
+  - question: "Berapa hasil dari 160 / 8?"
+    answers: ["20"]
+  - question: "Berapa hasil dari 92 - 47?"
+    answers: ["45"]
+  - question: "Berapa hasil dari 27 + 45?"
+    answers: ["72"]
+  - question: "Berapa hasil dari 13 x 7?"
+    answers: ["91"]
+  - question: "Berapa hasil dari 105 / 5?"
+    answers: ["21"]
+  - question: "Berapa hasil dari 35 x 2 + 15?"
+    answers: ["85"]
+  - question: "Berapa jumlah maksimal item dalam 1 stack normal di Minecraft?"
+    answers: ["64"]
+  - question: "Berapa jumlah maksimal Ender Pearl dalam 1 stack?"
+    answers: ["16"]
+  - question: "Berapa jumlah blok Obsidian minimal untuk membuat Nether Portal?"
+    answers: ["10"]
+  - question: "Boss utama di dimensi The End bernama?"
+    answers: ["ender dragon", "naga ender"]
+  - question: "Boss yang di-summon menggunakan 4 Soul Sand dan 3 Wither Skeleton Skull adalah?"
+    answers: ["wither"]
+  - question: "Mob hijau yang meledak saat mendekati player adalah?"
+    answers: ["creeper"]
+  - question: "Mob tinggi hitam yang marah jika dilihat matanya adalah?"
+    answers: ["enderman"]
+  - question: "Item apa yang dibutuhkan untuk menjinakkan Wolf di Minecraft?"
+    answers: ["bone", "tulang"]
+  - question: "Item apa yang dibutuhkan untuk menjinakkan Cat di Minecraft?"
+    answers: ["raw cod", "raw salmon", "ikan"]
+  - question: "Dimensi tempat Blaze dan Ghast berada adalah?"
+    answers: ["nether", "the nether"]
+  - question: "Dimensi tempat Shulker berada adalah?"
+    answers: ["end", "the end", "end city"]
+  - question: "Ore paling langka yang biasa dipakai untuk upgrade armor Diamond adalah?"
+    answers: ["ancient debris", "netherite"]
+  - question: "Alat yang digunakan untuk menambang Obsidian adalah?"
+    answers: ["diamond pickaxe", "netherite pickaxe"]
+  - question: "Mob yang menjatuhkan Blaze Rod adalah?"
+    answers: ["blaze"]
+  - question: "Mob yang menjatuhkan Ghast Tear adalah?"
+    answers: ["ghast"]
+  - question: "Mob yang menjatuhkan Ender Pearl adalah?"
+    answers: ["enderman"]
+  - question: "Mob yang menjatuhkan Gunpowder adalah?"
+    answers: ["creeper", "ghast", "witch"]
+  - question: "Mob yang menjatuhkan String dan Spider Eye adalah?"
+    answers: ["spider", "laba-laba", "cave spider"]
+  - question: "Mob yang menjatuhkan Bone dan Arrow adalah?"
+    answers: ["skeleton"]
+  - question: "Mob yang menjatuhkan Rotten Flesh adalah?"
+    answers: ["zombie", "husk", "drowned"]
+  - question: "Berapa ketinggian Y terbaik untuk mencari Ancient Debris di Nether?"
+    answers: ["15", "y15", "y 15"]
+  - question: "Blok apa yang tidak terpengaruh gravitasi selain air/lava: Sand atau Dirt?"
+    answers: ["dirt"]
+  - question: "Cairan apa yang mengubah Lava Source menjadi Obsidian?"
+    answers: ["air", "water"]
+  - question: "Cairan apa yang mengubah Flowing Lava menjadi Cobblestone?"
+    answers: ["air", "water"]
+  - question: "Apa nama meja untuk menggabungkan enchantment di Minecraft?"
+    answers: ["anvil"]
+  - question: "Apa nama meja untuk membuat ramuan (potion) di Minecraft?"
+    answers: ["brewing stand"]
+  - question: "Apa nama item yang menyelamatkan player dari kematian saat dipegang?"
+    answers: ["totem of undying", "totem"]
+  - question: "Apa nama item sayap untuk terbang di Minecraft?"
+    answers: ["elytra"]
+  - question: "Bahan bakar utama untuk terbang menggunakan Elytra adalah?"
+    answers: ["firework rocket", "firework", "roket"]
+  - question: "Berapa banyak mata (Eye of Ender) maksimal untuk mengisi End Portal Frame?"
+    answers: ["12"]
+  - question: "Mob bawah air yang menjaga Ocean Monument adalah?"
+    answers: ["guardian", "elder guardian"]
+  - question: "Mob raksasa di Deep Dark yang mendeteksi getaran adalah?"
+    answers: ["warden"]
+  - question: "Struktur bawah tanah tempat End Portal berada disebut?"
+    answers: ["stronghold"]
+  - question: "Apa nama villager yang menjual enchanted book?"
+    answers: ["librarian"]
+  - question: "Apa nama villager yang menjual panah dan busur?"
+    answers: ["fletcher"]
+  - question: "Apa nama hewan yang bisa dinaiki menggunakan Carrot on a Stick?"
+    answers: ["pig", "babi"]
+  - question: "Apa nama hewan yang bisa berjalan di atas lava di Nether?"
+    answers: ["strider"]
+  - question: "Jamur apa yang dipakai untuk mengendalikan Strider?"
+    answers: ["warped fungus"]
+  - question: "Armor apa yang membuat Piglin tidak menyerang player?"
+    answers: ["gold", "emas", "golden"]
+  - question: "Item apa yang dipakai untuk barter dengan Piglin?"
+    answers: ["gold ingot", "emas"]
+  - question: "Berapa banyak buku (Bookshelf) maksimal di sekitar Enchanting Table untuk level 30?"
+    answers: ["15"]
+  - question: "Apa nama batu biru yang digunakan untuk enchanting?"
+    answers: ["lapis lazuli", "lapis"]
+  - question: "Apa nama blok untuk respawn di dimensi Nether?"
+    answers: ["respawn anchor"]
+  - question: "Item apa yang dipakai untuk mengisi daya Respawn Anchor?"
+    answers: ["glowstone"]
+  - question: "Apa yang terjadi jika tidur di Bed di Nether atau The End?"
+    answers: ["meledak", "explode", "ledakan"]
+  - question: "Berapa jumlah Wool yang dibutuhkan untuk membuat 1 Bed?"
+    answers: ["3"]
+  - question: "Berapa jumlah Cobblestone yang dibutuhkan untuk membuat 1 Furnace?"
+    answers: ["8"]
+  - question: "Berapa jumlah Plank yang dibutuhkan untuk membuat 1 Chest?"
+    answers: ["8"]
+  - question: "Berapa jumlah Plank yang dibutuhkan untuk membuat 1 Crafting Table?"
+    answers: ["4"]
+  - question: "Apa nama mob kecil yang muncul saat melempar Ender Pearl?"
+    answers: ["endermite"]
+  - question: "Apa nama mob terbang yang muncul jika player tidak tidur 3 hari?"
+    answers: ["phantom"]
+  - question: "Item apa yang digunakan untuk memperbaiki Elytra di Anvil?"
+    answers: ["phantom membrane"]
+  - question: "Apa nama tumbuhan di Nether yang dipakai sebagai bahan dasar semua potion?"
+    answers: ["nether wart"]
+  - question: "Apa nama blok cahaya yang diambil dari pohon di Nether?"
+    answers: ["shroomlight"]
+  - question: "Apa nama pedang terkuat standar vanilla di Minecraft?"
+    answers: ["netherite sword"]
+  - question: "Ibukota negara Indonesia adalah?"
+    answers: ["jakarta", "nusantara"]
+  - question: "Ibukota negara Jepang adalah?"
+    answers: ["tokyo"]
+  - question: "Ibukota negara Korea Selatan adalah?"
+    answers: ["seoul"]
+  - question: "Ibukota negara Malaysia adalah?"
+    answers: ["kuala lumpur"]
+  - question: "Ibukota negara Thailand adalah?"
+    answers: ["bangkok"]
+  - question: "Ibukota negara Inggris adalah?"
+    answers: ["london"]
+  - question: "Ibukota negara Prancis adalah?"
+    answers: ["paris"]
+  - question: "Planet terdekat dengan Matahari adalah?"
+    answers: ["merkurius", "mercury"]
+  - question: "Planet terbesar di tata surya kita adalah?"
+    answers: ["jupiter"]
+  - question: "Planet yang terkenal memiliki cincin indah adalah?"
+    answers: ["saturnus", "saturn"]
+  - question: "Planet merah di tata surya disebut?"
+    answers: ["mars"]
+  - question: "Satelit alami Bumi adalah?"
+    answers: ["bulan", "moon"]
+  - question: "Bintang yang menjadi pusat tata surya kita adalah?"
+    answers: ["matahari", "sun"]
+  - question: "Warna campuran biru dan kuning menghasilkan warna?"
+    answers: ["hijau", "green"]
+  - question: "Warna campuran merah dan kuning menghasilkan warna?"
+    answers: ["oranye", "orange", "jingga"]
+  - question: "Warna campuran merah dan biru menghasilkan warna?"
+    answers: ["ungu", "purple"]
+  - question: "Warna campuran merah dan putih menghasilkan warna?"
+    answers: ["pink", "merah muda"]
+  - question: "Warna campuran hitam dan putih menghasilkan warna?"
+    answers: ["abu-abu", "abu", "grey", "gray"]
+  - question: "Hewan mamalia yang bisa terbang adalah?"
+    answers: ["kelelawar", "bat"]
+  - question: "Hewan tercepat di darat adalah?"
+    answers: ["cheetah", "citah"]
+  - question: "Hewan mamalia terbesar di laut adalah?"
+    answers: ["paus biru", "paus", "whale"]
+  - question: "Hewan yang dijuluki raja hutan adalah?"
+    answers: ["singa", "lion"]
+  - question: "Hewan berkantung yang berasal dari Australia adalah?"
+    answers: ["kanguru", "kangaroo"]
+  - question: "Hewan hitam putih pemakan bambu dari Tiongkok adalah?"
+    answers: ["panda"]
+  - question: "Berapa jumlah hari dalam 1 tahun kabisat?"
+    answers: ["366"]
+  - question: "Berapa jumlah hari dalam 1 tahun biasa?"
+    answers: ["365"]
+  - question: "Berapa jumlah bulan dalam 1 tahun?"
+    answers: ["12"]
+  - question: "Berapa jumlah jam dalam 1 hari?"
+    answers: ["24"]
+  - question: "Berapa jumlah menit dalam 1 jam?"
+    answers: ["60"]
+  - question: "Berapa jumlah detik dalam 1 menit?"
+    answers: ["60"]
+  - question: "Berapa jumlah warna pada pelangi?"
+    answers: ["7"]
+  - question: "Berapa jumlah sisi pada bangun segi enam (heksagon)?"
+    answers: ["6"]
+  - question: "Berapa jumlah sisi pada bangun segi delapan (oktagon)?"
+    answers: ["8"]
+  - question: "Alat pernapasan ikan adalah?"
+    answers: ["insang"]
+  - question: "Gas yang dihirup manusia saat bernapas adalah?"
+    answers: ["oksigen", "o2"]
+  - question: "Gas yang dibutuhkan tumbuhan untuk fotosintesis adalah?"
+    answers: ["karbon dioksida", "co2"]
+  - question: "Rumus kimia air adalah?"
+    answers: ["h2o"]
+  - question: "Benua terbesar di dunia adalah?"
+    answers: ["asia"]
+  - question: "Samudra terluas di dunia adalah?"
+    answers: ["pasifik", "samudra pasifik"]
+  - question: "Gunung tertinggi di dunia adalah?"
+    answers: ["everest", "gunung everest"]
+  - question: "Sungai terpanjang di Indonesia adalah?"
+    answers: ["kapuas", "sungai kapuas"]
+  - question: "Danau vulkanik terbesar di Indonesia adalah?"
+    answers: ["toba", "danau toba"]
+  - question: "Pulau terbesar di Indonesia adalah?"
+    answers: ["kalimantan", "papua"]
+  - question: "Mata uang negara Indonesia adalah?"
+    answers: ["rupiah", "idr"]
+  - question: "Mata uang negara Jepang adalah?"
+    answers: ["yen", "jpy"]
+
+# Daftar 30 hadiah item gacha (tanpa gems)
+rewards:
+  diamond_16:
+    name: "&b16x Diamond"
+    material: DIAMOND
+    weight: 18
+    commands:
+      - "give {player} minecraft:diamond 16"
+  diamond_32:
+    name: "&b32x Diamond"
+    material: DIAMOND
+    weight: 10
+    commands:
+      - "give {player} minecraft:diamond 32"
+  emerald_32:
+    name: "&a32x Emerald"
+    material: EMERALD
+    weight: 18
+    commands:
+      - "give {player} minecraft:emerald 32"
+  emerald_64:
+    name: "&a64x Emerald"
+    material: EMERALD
+    weight: 10
+    commands:
+      - "give {player} minecraft:emerald 64"
+  gold_ingot_32:
+    name: "&632x Gold Ingot"
+    material: GOLD_INGOT
+    weight: 20
+    commands:
+      - "give {player} minecraft:gold_ingot 32"
+  iron_ingot_64:
+    name: "&f64x Iron Ingot"
+    material: IRON_INGOT
+    weight: 22
+    commands:
+      - "give {player} minecraft:iron_ingot 64"
+  netherite_scrap_2:
+    name: "&42x Netherite Scrap"
+    material: NETHERITE_SCRAP
+    weight: 8
+    commands:
+      - "give {player} minecraft:netherite_scrap 2"
+  netherite_ingot_1:
+    name: "&4&l1x Netherite Ingot"
+    material: NETHERITE_INGOT
+    weight: 4
+    commands:
+      - "give {player} minecraft:netherite_ingot 1"
+  ancient_debris_2:
+    name: "&c2x Ancient Debris"
+    material: ANCIENT_DEBRIS
+    weight: 7
+    commands:
+      - "give {player} minecraft:ancient_debris 2"
+  golden_apple_8:
+    name: "&68x Golden Apple"
+    material: GOLDEN_APPLE
+    weight: 16
+    commands:
+      - "give {player} minecraft:golden_apple 8"
+  enchanted_golden_apple_1:
+    name: "&d&l1x Enchanted Golden Apple"
+    material: ENCHANTED_GOLDEN_APPLE
+    weight: 3
+    commands:
+      - "give {player} minecraft:enchanted_golden_apple 1"
+  totem_of_undying_1:
+    name: "&e&l1x Totem of Undying"
+    material: TOTEM_OF_UNDYING
+    weight: 5
+    commands:
+      - "give {player} minecraft:totem_of_undying 1"
+  ender_pearl_16:
+    name: "&316x Ender Pearl"
+    material: ENDER_PEARL
+    weight: 18
+    commands:
+      - "give {player} minecraft:ender_pearl 16"
+  blaze_rod_16:
+    name: "&616x Blaze Rod"
+    material: BLAZE_ROD
+    weight: 14
+    commands:
+      - "give {player} minecraft:blaze_rod 16"
+  experience_bottle_64:
+    name: "&a64x Bottle o' Enchanting"
+    material: EXPERIENCE_BOTTLE
+    weight: 18
+    commands:
+      - "give {player} minecraft:experience_bottle 64"
+  obsidian_32:
+    name: "&532x Obsidian"
+    material: OBSIDIAN
+    weight: 16
+    commands:
+      - "give {player} minecraft:obsidian 32"
+  crying_obsidian_16:
+    name: "&516x Crying Obsidian"
+    material: CRYING_OBSIDIAN
+    weight: 12
+    commands:
+      - "give {player} minecraft:crying_obsidian 16"
+  quartz_64:
+    name: "&f64x Nether Quartz"
+    material: QUARTZ
+    weight: 20
+    commands:
+      - "give {player} minecraft:quartz 64"
+  glowstone_32:
+    name: "&e32x Glowstone"
+    material: GLOWSTONE
+    weight: 18
+    commands:
+      - "give {player} minecraft:glowstone 32"
+  sea_lantern_16:
+    name: "&b16x Sea Lantern"
+    material: SEA_LANTERN
+    weight: 15
+    commands:
+      - "give {player} minecraft:sea_lantern 16"
+  shulker_shell_2:
+    name: "&d2x Shulker Shell"
+    material: SHULKER_SHELL
+    weight: 7
+    commands:
+      - "give {player} minecraft:shulker_shell 2"
+  shulker_box_1:
+    name: "&d&l1x Shulker Box"
+    material: SHULKER_BOX
+    weight: 5
+    commands:
+      - "give {player} minecraft:shulker_box 1"
+  beacon_1:
+    name: "&b&l1x Beacon"
+    material: BEACON
+    weight: 2
+    commands:
+      - "give {player} minecraft:beacon 1"
+  nether_star_1:
+    name: "&f&l1x Nether Star"
+    material: NETHER_STAR
+    weight: 3
+    commands:
+      - "give {player} minecraft:nether_star 1"
+  heart_of_the_sea_1:
+    name: "&31x Heart of the Sea"
+    material: HEART_OF_THE_SEA
+    weight: 6
+    commands:
+      - "give {player} minecraft:heart_of_the_sea 1"
+  nautilus_shell_4:
+    name: "&f4x Nautilus Shell"
+    material: NAUTILUS_SHELL
+    weight: 10
+    commands:
+      - "give {player} minecraft:nautilus_shell 4"
+  slime_ball_32:
+    name: "&a32x Slimeball"
+    material: SLIME_BALL
+    weight: 15
+    commands:
+      - "give {player} minecraft:slime_ball 32"
+  phantom_membrane_8:
+    name: "&78x Phantom Membrane"
+    material: PHANTOM_MEMBRANE
+    weight: 14
+    commands:
+      - "give {player} minecraft:phantom_membrane 8"
+  firework_rocket_64:
+    name: "&c64x Firework Rocket"
+    material: FIREWORK_ROCKET
+    weight: 18
+    commands:
+      - "give {player} minecraft:firework_rocket 64"
+  cooked_beef_64:
+    name: "&664x Steak"
+    material: COOKED_BEEF
+    weight: 24
+    commands:
+      - "give {player} minecraft:cooked_beef 64"
